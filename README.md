@@ -1,15 +1,15 @@
-# LangChain-Gemini-Chatbot
+# ChatGPT-Like App using LangChain and OpenAI
 
-A conversational AI chatbot built using **Google Gemini**, **LangChain**, and **Streamlit** — designed to simulate ChatGPT-like interactions directly from your browser.  
-It showcases how to integrate **Generative AI (Gemini API)** with a modern, interactive **Streamlit UI** and **LangChain** for enhanced reasoning.
+An interactive chatbot built with **Streamlit**, **LangChain**, and **OpenAI GPT** models — designed to replicate the ChatGPT-style chat experience.
+It provides a conversational interface where users can interact with an AI assistant in real time.
 
 ---
 
 ## Features
 - Real-time chatbot interface using **Streamlit**
-- Powered by **Google Gemini API**
-- Enhanced with **LangChain** for context handling and chaining
-- Secure key management using `.env` and **python-dotenv**
+- Powered by **OpenAI’s** GPT Models (e.g. gpt-3.5-turbo)
+- Built using **LangChain** for better modularity and chaining
+- API key protection using **.env** and **python-dotenv**
 - Easy to deploy locally or on **Streamlit Cloud**
 
 ---
@@ -18,9 +18,10 @@ It showcases how to integrate **Generative AI (Gemini API)** with a modern, inte
 - **Python 3.10+**
 - **LangChain**
 - **Streamlit**
-- **Google Gemini API**
+- **OpenAI API**
 - **dotenv**
 
 ---
+
 
 
